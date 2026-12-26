@@ -6,7 +6,7 @@ models (diabetic vs non-diabetic).
 
 **Live demo:** [https://sugar-spike-predictor-92g4.onrender.com/](https://sugar-spike-predictor-92g4.onrender.com/)
 
-This is a clinical prediction form with charts and RMSE ranges — not a wellness landing page.
+The Flask interface accepts model inputs and displays estimates, charts, and model-error ranges for this research demonstration.
 
 > Not medical advice. For research and education only. Always follow your clinician’s guidance.
 
